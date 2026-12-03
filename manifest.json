@@ -1,0 +1,16 @@
+[
+    {
+        "identifier": "main",
+        "latest_version": "1.0.0",
+        "file_name": "main.lua",
+        "url": "src/main.lua",
+        "hash": "ebb7925c6326afa14ed3d9362453afebfc4829f1c424b9fe13b0a13a8caa47a4"
+    },
+    {
+        "identifier": "fluent",
+        "latest_version": "1.0.1",
+        "file_name": "fluent.lua",
+        "url": "src/fluent.lua",
+        "hash": "3c41b88c013164bdfe256bfede5f7c2338790fa8081a2bcb9e3c3320389806f7"
+    }
+]
