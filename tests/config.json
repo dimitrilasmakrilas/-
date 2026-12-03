@@ -1,0 +1,17 @@
+[
+    {
+        "slug": "sunc",
+        "display": "sUNC",
+        "versions": ["v2.0"],
+        "source": {
+            "v2.0": "tests/src/sunc.lua"
+        },
+        "websites": ["sunc.io", "sunc.su"],
+        "dedicated_test_place": 0,
+        "file_version": "1.0.0",
+        "ui": {
+            "tab_name": "sUNC test",
+            "description": "hookfunction real"
+        }
+    }
+]
