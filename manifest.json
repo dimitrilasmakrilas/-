@@ -8,9 +8,9 @@
     },
     {
         "identifier": "fluent",
-        "latest_version": "1.0.0",
+        "latest_version": "1.0.1",
         "file_name": "fluent.lua",
         "url": "src/fluent.lua",
-        "hash": "002ef77a32d3f10c1fa7080ccdbe26445ff7ab16d7812e6c85f9e1b091ee5045"
+        "hash": "3c41b88c013164bdfe256bfede5f7c2338790fa8081a2bcb9e3c3320389806f7"
     }
 ]
